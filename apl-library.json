@@ -1,20 +1,20 @@
 {
-  "name": "diffidm",
-  "package": "diffidm",
-  "version": "1.0.0",
-  "title": "مكتبة diffidm — مكتبة diffidm للغة APL للغة APL",
-  "description": "مكتبة diffidm للغة APL. كلمات عربية للغة APL تلف حزمة diffidm.",
-  "entry": "diffidm_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "diffidm"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "diffidm"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-diffidm"
+ "name": "diffidm",
+ "package": "diffidm",
+ "version": "1.0.0",
+ "title": "مكتبة diffidm للغة APL",
+ "description": "مكتبة diffidm للغة APL. كلمات عربية للغة APL تلف حزمة diffidm.",
+ "entry": "diffidm_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "diffidm"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "diffidm"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-diffidm"
 }
