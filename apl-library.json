@@ -3,7 +3,7 @@
  "package": "diffidm",
  "version": "1.0.0",
  "title": "مكتبة diffidm للغة APL",
- "description": "مكتبة diffidm للغة APL. كلمات عربية للغة APL تلف حزمة diffidm.",
+ "description": "محاكاة حركة المرور القابلة للاشتقاق بأسماء عربية: طبقة IDM وتقييد القيم.",
  "entry": "diffidm_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
